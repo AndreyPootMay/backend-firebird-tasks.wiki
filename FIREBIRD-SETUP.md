@@ -1,3 +1,10 @@
+### Docker image pull
+
+```
+docker run --name fb -d -e ISC_PASSWORD=password -e FIREBIRD_DATABASE=tasks.db -e EnableLegacyClientAuth=false -e EnableWireCrypt=true -p 3050:3050 jacobalberty/firebird
+```
+
+
 ### Table DDL
 
 ```sql
